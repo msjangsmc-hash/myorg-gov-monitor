@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>정부기관 보안·법령 동향 — 2026-12-16</title>
+  <title>정부기관 보안·법령 동향 — 2026-12-17</title>
   <style>
     /* ── RawBlock Design System ── */
     @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Work+Sans:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap');
@@ -84,8 +84,8 @@
         <i data-lucide="shield-check"></i>
         정부기관 보안·법령 동향
       </div>
-      <span class="header-date">2026년 12월 16일 (수)</span>
-      <span class="header-count">신규 0건</span>
+      <span class="header-date">2026년 12월 17일 (목)</span>
+      <span class="header-count">신규 2건</span>
     </div>
   </header>
 
@@ -115,10 +115,27 @@
       <div class="section-header">
         <span class="section-icon"><i data-lucide="alert-triangle"></i></span>
         <h2 class="section-title">KISA 보호나라</h2>
-        <span class="section-badge">0건</span>
+        <span class="section-badge">2건</span>
       </div>
       <div class="cards">
-        <p class="empty">오늘 신규 업데이트 없음</p>
+        
+      <article class="card">
+        <a class="card-title" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73329" target="_blank" rel="noopener noreferrer">Oracle 제품 보안 업데이트 권고</a>
+        <div class="card-meta">
+          <span class="meta-badge alert">🚨 보안공지</span>
+          <span class="meta-date">2026-12-16</span>
+        </div>
+        
+      </article>
+
+      <article class="card">
+        <a class="card-title" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73328" target="_blank" rel="noopener noreferrer">IIS NET 취약점 보안점검 권고</a>
+        <div class="card-meta">
+          <span class="meta-badge alert">🚨 보안공지</span>
+          <span class="meta-date">2026-12-16</span>
+        </div>
+        
+      </article>
       </div>
     </section>
 
@@ -149,17 +166,21 @@
         <span class="section-icon"><i data-lucide="brain"></i></span>
         <h2 class="section-title">종합 분석</h2>
       </div>
-      <pre class="analysis-body">금일 수집된 정부기관(과기정통부, 개인정보보호위원회, 법제처, KISA 보호나라) 신규 게시물은 없습니다.
+      <pre class="analysis-body">[KISA 보호나라] - Oracle 제품 보안 업데이트 권고
+체크포인트: 사내 운영 중인 Oracle DB, WebLogic, Java 등 관련 제품군 및 버전 현황을 식별하고, 제조사 보안 권고에 따른 최신 보안 패치 적용 여부를 즉시 점검하세요.
+
+[KISA 보호나라] - IIS NET 취약점 보안점검 권고
+체크포인트: 대외 서비스 및 내부망 Windows Server 환경의 IIS와 .NET 구동 자산을 전수 조사하여 최신 보안 업데이트 적용 및 완화 조치 이행 상태를 확인하세요.
 
 == 종합 시사점 ==
-🔴 긴급: 신규 보안 공지 및 법령 개정 사항이 부재하므로 기존 고위험 취약점(CVE) 패치 적용 여부와 주요 자산의 접근통제 로그 이상 징후를 상시 점검하세요.
-🟠 단기: 개인정보 처리방침, 수탁사 관리 현황 및 내부 정보보호 지침이 현행 규제 요건과 정합성을 유지하고 있는지 정기 컴플라이언스 점검을 수행하세요.
-🟡 중기: 향후 신규 행정예고 및 보안 권고 발령 시 즉각적인 영향도 분석이 가능하도록 IT 자산 인벤토리(CMDB)와 규제 모니터링 체계를 지속 고도화하세요.</pre>
+🔴 대외 노출 웹 서버(IIS/.NET) 및 핵심 데이터베이스·미들웨어(Oracle) 자산의 패치 누락 여부를 우선 식별하고, 영향도 높은 시스템부터 긴급 보안 업데이트 및 WAF·방화벽 접근 통제 점검을 적용해야 합니다.
+🟠 스테이징 환경에서 패치 호환성 및 서비스 영향도 검증을 완료한 뒤 운영 환경에 순차 반영하고, 즉시 패치가 어려운 자산에는 네트워크 격리나 가상 패치 등 보완 통제를 적용하세요.
+🟡 자산관리대장(CMDB) 내 상용 소프트웨어 및 웹 프레임워크 버전 정보를 현행화하고, 정기 취약점 점검 및 패치 이력 관리 체계를 정비해 컴플라이언스 증적을 확보하시기 바랍니다.</pre>
     </section>
   </main>
 
   <footer class="site-footer">
-    마지막 업데이트: 2026-12-16 06:40 KST
+    마지막 업데이트: 2026-12-17 06:40 KST
   </footer>
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
   <script>lucide.createIcons();</script>
