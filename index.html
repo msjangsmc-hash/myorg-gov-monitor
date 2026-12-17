@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>정부기관 보안·법령 동향 — 2026-12-17</title>
+  <title>정부기관 보안·법령 동향 — 2026-12-18</title>
   <style>
     /* ── RawBlock Design System ── */
     @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Work+Sans:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap');
@@ -84,7 +84,7 @@
         <i data-lucide="shield-check"></i>
         정부기관 보안·법령 동향
       </div>
-      <span class="header-date">2026년 12월 17일 (목)</span>
+      <span class="header-date">2026년 12월 18일 (금)</span>
       <span class="header-count">신규 2건</span>
     </div>
   </header>
@@ -120,19 +120,19 @@
       <div class="cards">
         
       <article class="card">
-        <a class="card-title" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73329" target="_blank" rel="noopener noreferrer">Oracle 제품 보안 업데이트 권고</a>
+        <a class="card-title" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73331" target="_blank" rel="noopener noreferrer">Cisco 제품 보안 업데이트 권고</a>
         <div class="card-meta">
           <span class="meta-badge alert">🚨 보안공지</span>
-          <span class="meta-date">2026-12-16</span>
+          <span class="meta-date">2026-12-17</span>
         </div>
         
       </article>
 
       <article class="card">
-        <a class="card-title" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73328" target="_blank" rel="noopener noreferrer">IIS NET 취약점 보안점검 권고</a>
+        <a class="card-title" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73330" target="_blank" rel="noopener noreferrer">Apache 제품 보안 업데이트 권고</a>
         <div class="card-meta">
           <span class="meta-badge alert">🚨 보안공지</span>
-          <span class="meta-date">2026-12-16</span>
+          <span class="meta-date">2026-12-17</span>
         </div>
         
       </article>
@@ -166,21 +166,21 @@
         <span class="section-icon"><i data-lucide="brain"></i></span>
         <h2 class="section-title">종합 분석</h2>
       </div>
-      <pre class="analysis-body">[KISA 보호나라] - Oracle 제품 보안 업데이트 권고
-체크포인트: 사내 운영 중인 Oracle DB, WebLogic, Java 등 관련 제품군 및 버전 현황을 식별하고, 제조사 보안 권고에 따른 최신 보안 패치 적용 여부를 즉시 점검하세요.
+      <pre class="analysis-body">[KISA 보호나라] - Cisco 제품 보안 업데이트 권고
+체크포인트: 자산관리대장에서 운영 중인 Cisco 제품·버전과 공지의 영향 범위를 대조하고, 해당 제품은 보안 패치 적용 및 서비스 영향 검증 일정을 지정하세요.
 
-[KISA 보호나라] - IIS NET 취약점 보안점검 권고
-체크포인트: 대외 서비스 및 내부망 Windows Server 환경의 IIS와 .NET 구동 자산을 전수 조사하여 최신 보안 업데이트 적용 및 완화 조치 이행 상태를 확인하세요.
+[KISA 보호나라] - Apache 제품 보안 업데이트 권고
+체크포인트: 웹·애플리케이션 서버에서 사용하는 Apache 제품·버전을 식별해 취약 여부를 확인하고, 영향 시스템에 패치를 우선 적용한 뒤 재기동 및 서비스 정상 여부를 검증하세요.
 
 == 종합 시사점 ==
-🔴 대외 노출 웹 서버(IIS/.NET) 및 핵심 데이터베이스·미들웨어(Oracle) 자산의 패치 누락 여부를 우선 식별하고, 영향도 높은 시스템부터 긴급 보안 업데이트 및 WAF·방화벽 접근 통제 점검을 적용해야 합니다.
-🟠 스테이징 환경에서 패치 호환성 및 서비스 영향도 검증을 완료한 뒤 운영 환경에 순차 반영하고, 즉시 패치가 어려운 자산에는 네트워크 격리나 가상 패치 등 보완 통제를 적용하세요.
-🟡 자산관리대장(CMDB) 내 상용 소프트웨어 및 웹 프레임워크 버전 정보를 현행화하고, 정기 취약점 점검 및 패치 이력 관리 체계를 정비해 컴플라이언스 증적을 확보하시기 바랍니다.</pre>
+🔴 영향받는 Cisco·Apache 자산을 즉시 식별하고, 외부 노출 및 핵심 서비스 여부를 기준으로 패치 우선순위를 정하세요.
+🟠 패치 전 백업·변경 승인·롤백 계획을 확인하고 적용 결과와 예외 자산을 기록하세요.
+🟡 자산 목록과 패치 관리 절차를 정비해 신규 보안 공지의 영향 분석 및 조치 현황을 지속 추적하세요.</pre>
     </section>
   </main>
 
   <footer class="site-footer">
-    마지막 업데이트: 2026-12-17 06:40 KST
+    마지막 업데이트: 2026-12-18 06:40 KST
   </footer>
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
   <script>lucide.createIcons();</script>
